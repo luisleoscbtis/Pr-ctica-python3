@@ -2,7 +2,7 @@
 #Grupo: 2ºJ
 #Fecha: 22/2/26
 #Nombre de la practica: Visa y Pasaporte
-#Numero de practica: 3
+#Numero de practica: práctica 3
 print("Hola a que lugar quisiera ir?")
 print("Las opciones son: Estados unidos, Europa, Japon, Peru, Medio oriente")
 lugar=input("Ingresa el lugar que has seleccionado: ")
